@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zapatilla IA SECCIÓN 710</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+    <!-- HEADER -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom shadow-sm">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="#">SECCIÓN 710</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link active" href="#">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Tienda</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="flex-grow-1 d-flex align-items-center py-4">
+        <div class="container d-flex justify-content-center">
+            <div class="card product-card border-0 shadow-lg">
+                <div class="card-body p-4 p-md-5 text-center">
+                    
+                    <!-- Product Title -->
+                    <h1 class="product-title mb-4">Zapatilla IA SECCIÓN 710</h1>
+
+                    <!-- Product Image -->
+                    <div class="image-container position-relative mb-4" style="cursor: pointer;">
+                        <img id="mainShoeImage" src="img/blanco.png" alt="Zapatilla IA SECCIÓN 710" 
+                             data-bs-toggle="modal" data-bs-target="#shoeModal" 
+                             class="img-fluid product-image">
+                    </div>
+
+                    <!-- Color Swatches (Under shoe) -->
+                    <div class="color-swatches mb-4 d-flex justify-content-center gap-2">
+                        <div class="swatch bg-white border" data-color="blanco" title="Color Blanco: Clásico y limpio."></div>
+                        <div class="swatch bg-black" data-color="negro" title="Color Negro: Robusto y elegante."></div>
+                        <div class="swatch bg-warning" data-color="amarillo" title="Color Amarillo: Vibrante y energético."></div>
+                        <div class="swatch bg-danger" data-color="rojo" title="Color Rojo: Fuerte y apasionado."></div>
+                    </div>
+
+                    <!-- Size Selector -->
+                    <div class="size-selector mb-4">
+                        <label class="fw-bold d-block mb-2 text-muted">Selecciona tu talla</label>
+                        <div class="btn-group" role="group" aria-label="Sizes">
+                            <input type="radio" class="btn-check" name="size" id="size38" value="38" checked>
+                            <label class="btn btn-outline-dark size-btn" for="size38">38</label>
+
+                            <input type="radio" class="btn-check" name="size" id="size40" value="40">
+                            <label class="btn btn-outline-dark size-btn" for="size40">40</label>
+
+                            <input type="radio" class="btn-check" name="size" id="size42" value="42">
+                            <label class="btn btn-outline-dark size-btn" for="size42">42</label>
+                        </div>
+                    </div>
+
+                    <!-- Price and Buy Button -->
+                    <div class="d-flex justify-content-center align-items-center flex-column flex-md-row gap-3">
+                        <span class="product-price fs-2 fw-bold text-dark">$120 USD</span>
+                        <button class="btn btn-primary btn-buy fs-5 px-5 py-2" id="buyButton">COMPRAR</button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- BEIGE FOOTER -->
+    <footer class="bg-beige py-4 mt-auto">
+        <div class="container text-center">
+            <p class="mb-0 text-muted small">&copy; 2026 Sección 710. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- MODAL 1: Zoomed Shoe Image -->
+    <div class="modal fade" id="shoeModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-fullscreen">
+            <div class="modal-content bg-transparent border-0">
+                <div class="modal-body d-flex justify-content-center align-items-center position-relative">
+                    <button type="button" class="btn-close btn-close-white position-absolute top-0 end-0 m-4" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                    <img id="modalShoeImage" src="img/blanco.png" alt="Zapatilla en detalle" class="img-fluid modal-image">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 2: Buy Confirmation Window -->
+    <div class="modal fade" id="buyModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header border-0 pt-4 px-4">
+                    <h5 class="modal-title fw-bold">¡Compra realizada!</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body text-center px-4 pb-2">
+                    <p class="fs-5 mb-2">¡Producto añadido al carrito!</p>
+                    <p class="text-muted mb-1">Zapatilla IA SECCIÓN 710</p>
+                    <p class="text-muted small">Talla seleccionada: <span id="selectedSizeDisplay" class="fw-bold text-dark">38</span></p>
+                </div>
+                <div class="modal-footer border-0 justify-content-center pb-4 pt-2">
+                    <button type="button" class="btn btn-dark px-4 py-2" data-bs-dismiss="modal">Seguir comprando</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
